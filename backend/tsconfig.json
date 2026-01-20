@@ -1,0 +1,63 @@
+{
+  "compilerOptions": {
+    // Module settings
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    
+    // Target settings
+    "target": "ES2021",
+    "lib": ["ES2021"],
+    
+    // Output settings
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": "./",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "removeComments": true,
+    "incremental": true,
+    
+    // Strict type checking (ENABLED for security)
+    "strict": true,
+    "strictNullChecks": true,
+    "strictBindCallApply": true,
+    "strictFunctionTypes": true,
+    "strictPropertyInitialization": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "useUnknownInCatchVariables": true,
+    
+    // Additional checks
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+    "forceConsistentCasingInFileNames": true,
+    
+    // Decorator support (required for NestJS)
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    
+    // Skip lib checks for faster builds
+    "skipLibCheck": true,
+    
+    // Paths for cleaner imports
+    "paths": {
+      "@/*": ["src/*"],
+      "@common/*": ["src/common/*"],
+      "@entities/*": ["src/entities/*"],
+      "@auth/*": ["src/auth/*"],
+      "@projects/*": ["src/projects/*"],
+      "@users/*": ["src/users/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "test", "**/*.spec.ts"]
+}
